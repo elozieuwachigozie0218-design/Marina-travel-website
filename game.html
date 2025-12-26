@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ocean Quiz | Marina Travel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar solid">
+<h1>Marina Travel</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Tours</a>
+<a href="game.html" class="active">Ocean Quiz</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="quiz">
+<h2>Ocean Explorer Quiz</h2>
+<p>Which is the largest ocean?</p>
+<button onclick="check('Atlantic')">Atlantic</button>
+<button onclick="check('Pacific')">Pacific</button>
+<button onclick="check('Indian')">Indian</button>
+<button onclick="check('Arctic')">Arctic</button>
+<p id="result"></p>
+</section>
+
+<script>
+function check(answer){
+document.getElementById('result').innerText =
+answer === 'Pacific' ? 'Correct! 🌊' : 'Try again!';
+}
+</script>
+
+<footer>© 2025 Marina Travel</footer>
+</body>
+</html>
